@@ -6,7 +6,7 @@ export type Config = {
   model: Model;
 };
 
-export const modelIDs = ['gpt-4', 'gpt-3.5-turbo'] as const;
+export const modelIDs = ['gpt-4', 'gpt-4-turbo', 'gpt-3.5-turbo'] as const;
 export type ModelIDs = typeof modelIDs[number];
 
 export type Model = {
