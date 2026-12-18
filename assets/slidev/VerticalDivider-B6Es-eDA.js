@@ -1,0 +1,1 @@
+import{n as e}from"../rolldown-runtime-CGguqr29.js";import{L as t,t as n,v as r}from"../modules/vue-CtMNf--H.js";import{n as i,t as a}from"../_plugin-vue_export-helper-B2OEX_uI.js";function o(e,n){return t(),r(`div`,c)}var s,c,l;function u(){return(u=e((()=>{n(),i(),s={},c={class:`w-1px opacity-10 bg-current m-1 lg:m-2`},l=a(s,[[`render`,o]])})))()}export{u as n,l as t};
