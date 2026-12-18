@@ -2,6 +2,8 @@
 
 `cli-gpt` is a Command Line Interface (CLI) tool for interacting with OpenAI's Chat Completion API. You can communicate with an AI chatbot and easily manage user, assistant, and system roles in your conversation. The main features of this tool include the ability to persist chat conversations per folder, allowing you to have specific conversations in your home folder and per project. Additionally, you can include any local text files in the conversation and work with various system messages to guide the chatbot's behavior.
 
+[View the April 2023 presentation](https://synaptiko.github.io/cli-gpt/) · [Slide source and build instructions](slides/)
+
 ## Key Features
 
 - Persistent conversation management per folder (folder = chat thread)

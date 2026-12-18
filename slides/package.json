@@ -1,0 +1,17 @@
+{
+  "name": "cli-gpt-talk",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "slidev",
+    "build": "slidev build --base /cli-gpt/"
+  },
+  "devDependencies": {
+    "@slidev/cli": "53.5.1",
+    "vue": "^3.5.0"
+  },
+  "overrides": {
+    "dompurify": "3.5.1",
+    "image-size": "2.4.0"
+  }
+}
